@@ -1,0 +1,9 @@
+# Compiled binary
+compiler.exe
+
+# Build artifacts
+*.o
+*.obj
+
+# JSON dumps if they are regenerated
+ast.json

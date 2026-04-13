@@ -1,0 +1,8 @@
+P → StmtList
+StmtList → Stmt | Stmt StmtList
+Stmt → Decl | Assign
+Decl → TYPE ID [ NUMBER ] ;
+Assign → ID [ Expr ] = Expr ;
+Expr → Expr + Term | Expr - Term | Term
+Term → Term * Factor | Term / Factor | Factor
+Factor → ( Expr ) | NUMBER | ID | ID [ Expr ]
